@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<base href="web/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F3F1EA">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="每天一张金属价目帖：自动汇集公开报价，按日留存快照。可看日报、两期对比、历史与单字段走势；缺的如实标注，不猜数、不补零。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="金属日帖 · 每日金属报价">
+<meta property="og:description" content="自动汇集公开报价，按日留存快照；日报、两期对比、历史与单字段走势，缺的如实标注。">
+<meta property="og:image" content="avatar.svg">
+<meta name="twitter:card" content="summary">
+<title>金属日帖 · 每日金属报价</title>
+<link rel="icon" href="avatar.svg">
+<link rel="apple-touch-icon" href="avatar.svg">
+<link rel="stylesheet" href="./assets/style.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+<div id="app"></div>
+<div class="overlay" id="overlay" data-action="close-field"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+<div class="modal" id="share-modal" data-action="close-share" aria-hidden="true">
+  <div class="modal-card" id="share-card"></div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="./data/metals.js"></script>
+<script src="./assets/stats-core.js"></script>
+<script src="./assets/app.js"></script>
+</body>
+</html>
