@@ -1,0 +1,29 @@
+{
+  "name": "metal-quote-daily",
+  "version": "1.0.0",
+  "private": true,
+  "description": "每日金属报价抓取、存档与统计（微信小程序 + Node 服务端 + H5 预览）",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "crawl": "node server/scripts/crawl.js",
+    "export:preview": "node server/scripts/export-preview.js",
+    "seed": "node server/scripts/seed.js",
+    "test": "node server/scripts/selftest.js",
+    "probe": "node server/scripts/phase0-probe.js",
+    "build:cloud-probe": "node server/scripts/build-cloud-probe.js",
+    "build:cloud": "node server/scripts/build-cloud-metals.js",
+    "test:cloud": "node server/scripts/cloud-selftest.js",
+    "compare:cloud": "node server/scripts/compare-cloud-actions.js",
+    "compare:phase4": "node server/scripts/compare-phase4.js",
+    "drill:phase4": "node server/scripts/phase4-failure-drill.js",
+    "test:mini": "node server/scripts/test-miniprogram-api.js",
+    "backup:cloud": "node server/scripts/export-cloud-backup.js",
+    "check:schedule": "node server/scripts/check-schedule.js",
+    "check:release": "node server/scripts/check-release.js",
+    "gen:avatar": "node server/scripts/gen-avatar.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

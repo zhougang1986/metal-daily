@@ -1,0 +1,917 @@
+[
+  {
+    "id": "2026-12-01-1797524534280",
+    "date": "2026-12-01",
+    "kept": [
+      {
+        "key": "ccmn_cu",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_cu",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_ni",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_zn",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_sn",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_pt",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_pd_imp",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_pd_dom",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "ht_ag3",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "ht_pd_powder",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_gold",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_silver",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_pt",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_pt9995",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_pd",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_rh",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_ir",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_ru",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "intl_pd",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "cny_intl_pd",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      }
+    ],
+    "note": "抓取结果与已有记录一致，未改动快照",
+    "saved": {
+      "added": 0,
+      "changed": false,
+      "updated": 0
+    },
+    "missing": [],
+    "outcome": "no_change",
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "铜 CU2612 结算价 94710；镍 NI2612 结算价 118590；日间均价取 CU2612 9:00-15:00",
+        "asOfDate": "2026-12-01",
+        "expected": 3,
+        "fieldsFetched": 3
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "Au99.95 加权平均价 770，Au99.99 加权平均价 775.49",
+        "asOfDate": "2026-12-01",
+        "expected": 2,
+        "fieldsFetched": 2
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "长江有色页面仅展示最新交易日 2026-12-17，无 2026-12-01 历史查询",
+        "asOfDate": "2026-12-17",
+        "expected": 1,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "中金网现货行情列表（前 4 页）未找到 2026-12-01 的上海有色基本金属/贵金属报价文章",
+        "asOfDate": "2026-12-17",
+        "expected": 6,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "华通页面仅展示最新交易日 2026-12-17 的报价，无 2026-12-01 历史数据",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "asOfDate": null,
+        "expected": 8,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "asOfDate": null,
+        "expected": 2,
+        "fieldsFetched": 0
+      }
+    ],
+    "trigger": "cli",
+    "snapshot": {
+      "total": 25,
+      "filled": 25,
+      "origin": "sample",
+      "status": "complete"
+    },
+    "startedAt": "2026-12-17T16:22:14.280Z",
+    "durationMs": 1128,
+    "finishedAt": "2026-12-17T16:22:15.408Z",
+    "fetchedCount": 5
+  },
+  {
+    "id": "2026-12-17-1797524535561",
+    "date": "2026-12-17",
+    "kept": [],
+    "note": "写入 14 项（新增 14，更新 0）；11 项仍缺失",
+    "saved": {
+      "added": 14,
+      "changed": true,
+      "updated": 0
+    },
+    "missing": [
+      {
+        "key": "smm_pd_dom",
+        "reason": "来源公开页面未单列该字段",
+        "status": "ok"
+      },
+      {
+        "key": "rtj_gold",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_silver",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt9995",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pd",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_rh",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ir",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ru",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      },
+      {
+        "key": "cny_intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      }
+    ],
+    "outcome": "saved",
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "铜 CU2701 结算价 92120；镍 NI2701 结算价 115090；日间均价取 CU2701 9:00-15:00",
+        "asOfDate": "2026-12-17",
+        "expected": 3,
+        "fieldsFetched": 3
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "Au99.95 加权平均价 795，Au99.99 加权平均价 793.97",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 2
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "ok",
+        "message": "长江现货 1#铜 最低 95610 / 最高 96210 / 均价 95910",
+        "asOfDate": "2026-12-17",
+        "expected": 1,
+        "fieldsFetched": 1
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "ok",
+        "message": "基本金属：1#锌锭 均价 23600，1#电解镍 均价 116650，1#锡 均价 326300，1#电解铜 均价 95435；贵金属：铂99.95%(元/克) 均价 321，钯99.95%(元/克) 均价 224",
+        "asOfDate": "2026-12-17",
+        "expected": 6,
+        "fieldsFetched": 6
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "ok",
+        "message": "华通白银 国标三号 结算价 10272（定盘价 10139）；华通贵金属 钯粉 99.95% 今日均价 210（209-211）",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 2
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "asOfDate": null,
+        "expected": 8,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "asOfDate": null,
+        "expected": 2,
+        "fieldsFetched": 0
+      }
+    ],
+    "trigger": "cli",
+    "snapshot": {
+      "total": 25,
+      "filled": 14,
+      "origin": "crawl",
+      "status": "partial"
+    },
+    "startedAt": "2026-12-17T16:22:15.561Z",
+    "durationMs": 1124,
+    "finishedAt": "2026-12-17T16:22:16.685Z",
+    "fetchedCount": 14
+  },
+  {
+    "id": "2026-12-17-1797524615737",
+    "date": "2026-12-17",
+    "kept": [],
+    "note": "抓取结果与已有记录一致，未改动快照",
+    "saved": {
+      "added": 0,
+      "changed": false,
+      "updated": 0
+    },
+    "missing": [
+      {
+        "key": "smm_pd_dom",
+        "reason": "来源公开页面未单列该字段",
+        "status": "ok"
+      },
+      {
+        "key": "rtj_gold",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_silver",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt9995",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pd",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_rh",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ir",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ru",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      },
+      {
+        "key": "cny_intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      }
+    ],
+    "outcome": "no_change",
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "铜 CU2701 结算价 92120；镍 NI2701 结算价 115090；日间均价取 CU2701 9:00-15:00",
+        "asOfDate": "2026-12-17",
+        "expected": 3,
+        "fieldsFetched": 3
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "Au99.95 加权平均价 795，Au99.99 加权平均价 793.97",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 2
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "ok",
+        "message": "长江现货 1#铜 最低 95610 / 最高 96210 / 均价 95910",
+        "asOfDate": "2026-12-17",
+        "expected": 1,
+        "fieldsFetched": 1
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "ok",
+        "message": "基本金属：1#锌锭 均价 23600，1#电解镍 均价 116650，1#锡 均价 326300，1#电解铜 均价 95435；贵金属：铂99.95%(元/克) 均价 321，钯99.95%(元/克) 均价 224",
+        "asOfDate": "2026-12-17",
+        "expected": 6,
+        "fieldsFetched": 6
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "ok",
+        "message": "华通白银 国标三号 结算价 10272（定盘价 10139）；华通贵金属 钯粉 99.95% 今日均价 210（209-211）",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 2
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "asOfDate": null,
+        "expected": 8,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "asOfDate": null,
+        "expected": 2,
+        "fieldsFetched": 0
+      }
+    ],
+    "trigger": "manual",
+    "snapshot": {
+      "total": 25,
+      "filled": 14,
+      "origin": "crawl",
+      "status": "partial"
+    },
+    "startedAt": "2026-12-17T16:23:35.737Z",
+    "durationMs": 1493,
+    "finishedAt": "2026-12-17T16:23:37.230Z",
+    "fetchedCount": 14
+  },
+  {
+    "id": "2026-11-29-1797530326642",
+    "date": "2026-11-29",
+    "kept": [],
+    "note": "本次未取得可写入的数据，未生成新记录",
+    "saved": {
+      "added": 0,
+      "changed": false,
+      "updated": 0
+    },
+    "missing": [
+      {
+        "key": "shfe_cu",
+        "reason": "HTTP 404 https://www.shfe.com.cn/data/tradedata/future/dailydata/20261129dailyTimePrice.dat",
+        "status": "failed"
+      },
+      {
+        "key": "shfe_cu_day_avg",
+        "reason": "HTTP 404 https://www.shfe.com.cn/data/tradedata/future/dailydata/20261129dailyTimePrice.dat",
+        "status": "failed"
+      },
+      {
+        "key": "shfe_ni",
+        "reason": "HTTP 404 https://www.shfe.com.cn/data/tradedata/future/dailydata/20261129dailyTimePrice.dat",
+        "status": "failed"
+      },
+      {
+        "key": "ccmn_cu",
+        "reason": "长江有色页面仅展示最新交易日 2026-12-17，无 2026-11-29 历史查询",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_cu",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_ni",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_zn",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_sn",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_pt",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_pd_imp",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_pd_dom",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "ht_ag3",
+        "reason": "华通页面仅展示最新交易日 2026-12-17 的报价，无 2026-11-29 历史数据",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "ht_pd_powder",
+        "reason": "华通页面仅展示最新交易日 2026-12-17 的报价，无 2026-11-29 历史数据",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "sge_au9995",
+        "reason": "上金所页面未返回 Au99.95 / Au99.99 加权平均价（可能非交易日或尚未发布）",
+        "status": "failed"
+      },
+      {
+        "key": "sge_au9999",
+        "reason": "上金所页面未返回 Au99.95 / Au99.99 加权平均价（可能非交易日或尚未发布）",
+        "status": "failed"
+      },
+      {
+        "key": "rtj_gold",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_silver",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt9995",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pd",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_rh",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ir",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ru",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      },
+      {
+        "key": "cny_intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      }
+    ],
+    "outcome": "no_data",
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "failed",
+        "message": "HTTP 404 https://www.shfe.com.cn/data/tradedata/future/dailydata/20261129dailyTimePrice.dat",
+        "asOfDate": null,
+        "expected": 3,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "failed",
+        "message": "上金所页面未返回 Au99.95 / Au99.99 加权平均价（可能非交易日或尚未发布）",
+        "asOfDate": null,
+        "expected": 2,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "长江有色页面仅展示最新交易日 2026-12-17，无 2026-11-29 历史查询",
+        "asOfDate": "2026-12-17",
+        "expected": 1,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "中金网现货行情列表（前 4 页）未找到 2026-11-29 的上海有色基本金属/贵金属报价文章",
+        "asOfDate": "2026-12-17",
+        "expected": 6,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "华通页面仅展示最新交易日 2026-12-17 的报价，无 2026-11-29 历史数据",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "asOfDate": null,
+        "expected": 8,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "asOfDate": null,
+        "expected": 2,
+        "fieldsFetched": 0
+      }
+    ],
+    "trigger": "manual",
+    "snapshot": null,
+    "startedAt": "2026-12-17T17:58:46.642Z",
+    "durationMs": 1924,
+    "finishedAt": "2026-12-17T17:58:48.566Z",
+    "fetchedCount": 0
+  },
+  {
+    "id": "2026-12-01-1797530328630",
+    "date": "2026-12-01",
+    "kept": [
+      {
+        "key": "ccmn_cu",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_cu",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_ni",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_zn",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_sn",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_pt",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_pd_imp",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "smm_pd_dom",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "ht_ag3",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "ht_pd_powder",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_gold",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_silver",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_pt",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_pt9995",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_pd",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_rh",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_ir",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "rtj_ru",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "intl_pd",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      },
+      {
+        "key": "cny_intl_pd",
+        "from": "sample",
+        "reason": "本次未取到新值，沿用原有记录"
+      }
+    ],
+    "note": "抓取结果与已有记录一致，未改动快照",
+    "saved": {
+      "added": 0,
+      "changed": false,
+      "updated": 0
+    },
+    "missing": [],
+    "outcome": "no_change",
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "铜 CU2612 结算价 94710；镍 NI2612 结算价 118590；日间均价取 CU2612 9:00-15:00",
+        "asOfDate": "2026-12-01",
+        "expected": 3,
+        "fieldsFetched": 3
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "ok",
+        "message": "Au99.95 加权平均价 770，Au99.99 加权平均价 775.49",
+        "asOfDate": "2026-12-01",
+        "expected": 2,
+        "fieldsFetched": 2
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "长江有色页面仅展示最新交易日 2026-12-17，无 2026-12-01 历史查询",
+        "asOfDate": "2026-12-17",
+        "expected": 1,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "中金网现货行情列表（前 4 页）未找到 2026-12-01 的上海有色基本金属/贵金属报价文章",
+        "asOfDate": "2026-12-17",
+        "expected": 6,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "message": "华通页面仅展示最新交易日 2026-12-17 的报价，无 2026-12-01 历史数据",
+        "asOfDate": "2026-12-17",
+        "expected": 2,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "asOfDate": null,
+        "expected": 8,
+        "fieldsFetched": 0
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "asOfDate": null,
+        "expected": 2,
+        "fieldsFetched": 0
+      }
+    ],
+    "trigger": "manual",
+    "snapshot": {
+      "total": 25,
+      "filled": 25,
+      "origin": "sample",
+      "status": "complete"
+    },
+    "startedAt": "2026-12-17T17:58:48.630Z",
+    "durationMs": 1115,
+    "finishedAt": "2026-12-17T17:58:49.745Z",
+    "fetchedCount": 5
+  }
+]

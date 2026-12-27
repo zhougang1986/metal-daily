@@ -1,0 +1,9 @@
+{
+  "name": "金属日帖",
+  "shortName": "金属日帖",
+  "description": "每天一张金属价目帖：自动汇集公开报价，按日留存快照。可看日报、两期对比、历史与单字段走势；缺的如实标注，不猜数、不补零。",
+  "githubOwner": "zhougang1986",
+  "githubRepo": "metal-daily",
+  "workflow": "daily-crawl.yml",
+  "timezone": "Asia/Shanghai"
+}

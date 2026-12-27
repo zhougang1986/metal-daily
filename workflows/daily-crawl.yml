@@ -1,0 +1,74 @@
+name: 每日抓取并发布金属日帖
+
+on:
+  schedule:
+    # UTC 08:10 / 08:40 = 北京时间 16:10 / 16:40，周一至周五
+    - cron: '10 8 * * 1-5'
+    - cron: '40 8 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '抓取日期 YYYY-MM-DD（留空取当日）'
+        required: false
+        type: string
+      trigger:
+        description: '日志触发标记'
+        required: false
+        default: 'manual'
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'server/config/**'
+      - 'server/lib/**'
+      - 'server/adapters/**'
+      - 'server/crawler.js'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: metals-daily
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓取并重建公开数据
+        env:
+          TZ: Asia/Shanghai
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node web/scripts/build.js
+          else
+            DATE="${{ github.event.inputs.date }}"
+            TRIGGER="${{ github.event.inputs.trigger || 'schedule' }}"
+            if [ -n "$DATE" ]; then
+              node web/scripts/daily-crawl.js --date "$DATE" --trigger "$TRIGGER"
+            else
+              node web/scripts/daily-crawl.js --trigger "$TRIGGER"
+            fi
+          fi
+
+      - name: 提交更新
+        run: |
+          git config user.name "metal-daily-bot"
+          git config user.email "metal-daily-bot@users.noreply.github.com"
+          git add data/ web/data/
+          if git diff --staged --quiet; then
+            echo "无数据变化，跳过提交"
+          else
+            git commit -m "chore: 更新每日报价快照与公开页面数据"
+            git push
+          fi
