@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:56:45.585Z",
+  "generatedAt": "2026-12-30T09:26:11.930Z",
   "site": {
     "name": "金属日帖",
     "shortName": "金属日帖",
@@ -914,7 +914,7 @@
     }
   ],
   "status": {
-    "lastRunAt": "2026-12-30T08:56:40.703Z",
+    "lastRunAt": "2026-12-30T09:26:05.176Z",
     "scheduler": {
       "days": [
         "Mon",
@@ -935,71 +935,153 @@
         "id": "shfe",
         "name": "上海期货交易所",
         "access": "public",
-        "lastRunAt": "2026-12-30T08:56:40.703Z",
+        "lastRunAt": "2026-12-30T09:26:05.176Z",
         "lastStatus": "ok",
         "lastMessage": "铜 CU2701 结算价 95130；镍 NI2701 结算价 109920；日间均价取 CU2701 9:00-15:00",
         "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 3,
         "expected": 0,
-        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
+        "lastSuccessAt": "2026-12-30T09:26:05.176Z",
         "fields": []
       },
       "sge": {
         "id": "sge",
         "name": "上海黄金交易所",
         "access": "public",
-        "lastRunAt": "2026-12-30T08:56:40.703Z",
+        "lastRunAt": "2026-12-30T09:26:05.176Z",
         "lastStatus": "ok",
         "lastMessage": "Au99.95 加权平均价 761.87，Au99.99 加权平均价 764.9",
         "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 2,
         "expected": 0,
-        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
+        "lastSuccessAt": "2026-12-30T09:26:05.176Z",
         "fields": []
       },
       "ccmn": {
         "id": "ccmn",
         "name": "长江有色金属网",
         "access": "today-only",
-        "lastRunAt": "2026-12-30T08:56:40.703Z",
+        "lastRunAt": "2026-12-30T09:26:05.176Z",
         "lastStatus": "ok",
         "lastMessage": "长江现货 1#铜 最低 97930 / 最高 98330 / 均价 98130",
         "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 1,
         "expected": 0,
-        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
+        "lastSuccessAt": "2026-12-30T09:26:05.176Z",
         "fields": []
       },
       "smm": {
         "id": "smm",
         "name": "上海有色网报价（中金网公开转载）",
         "access": "today-only",
-        "lastRunAt": "2026-12-30T08:56:40.703Z",
+        "lastRunAt": "2026-12-30T09:26:05.176Z",
         "lastStatus": "ok",
         "lastMessage": "基本金属：1#锌锭 均价 24090，1#电解镍 均价 110600，1#锡 均价 301250，1#电解铜 均价 97410；贵金属：铂99.95%(元/克) 均价 340，钯99.95%(元/克) 均价 229",
         "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 6,
         "expected": 0,
-        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
+        "lastSuccessAt": "2026-12-30T09:26:05.176Z",
         "fields": []
       },
       "huatong": {
         "id": "huatong",
         "name": "中国白银网（华通报价）",
         "access": "today-only",
-        "lastRunAt": "2026-12-30T08:56:40.703Z",
+        "lastRunAt": "2026-12-30T09:26:05.176Z",
         "lastStatus": "ok",
         "lastMessage": "华通白银 国标三号 结算价 9851（定盘价 9738）；华通贵金属 钯粉 99.95% 今日均价 213（212-214）",
         "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 2,
         "expected": 0,
-        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
+        "lastSuccessAt": "2026-12-30T09:26:05.176Z",
         "fields": []
       }
     },
     "canCrawl": false
   },
   "logs": [
+    {
+      "id": "2026-12-30-1798622765176",
+      "date": "2026-12-30",
+      "trigger": "schedule",
+      "startedAt": "2026-12-30T09:26:05.176Z",
+      "finishedAt": "2026-12-30T09:26:11.907Z",
+      "durationMs": 6731,
+      "fetchedCount": 14,
+      "saved": {
+        "added": 0,
+        "updated": 0,
+        "changed": false
+      },
+      "snapshot": {
+        "status": "partial",
+        "filled": 14,
+        "total": 15,
+        "origin": "crawl"
+      },
+      "outcome": "no_change",
+      "note": "抓取结果与已有记录一致，未改动快照",
+      "missing": [
+        {
+          "key": "smm_pd_dom",
+          "reason": "来源公开页面未单列该字段",
+          "status": "ok"
+        }
+      ],
+      "kept": [],
+      "sources": [
+        {
+          "id": "shfe",
+          "name": "上海期货交易所",
+          "access": "public",
+          "status": "ok",
+          "fieldsFetched": 3,
+          "expected": 3,
+          "asOfDate": "2026-12-30",
+          "message": "铜 CU2701 结算价 95130；镍 NI2701 结算价 109920；日间均价取 CU2701 9:00-15:00"
+        },
+        {
+          "id": "sge",
+          "name": "上海黄金交易所",
+          "access": "public",
+          "status": "ok",
+          "fieldsFetched": 2,
+          "expected": 2,
+          "asOfDate": "2026-12-30",
+          "message": "Au99.95 加权平均价 761.87，Au99.99 加权平均价 764.9"
+        },
+        {
+          "id": "ccmn",
+          "name": "长江有色金属网",
+          "access": "today-only",
+          "status": "ok",
+          "fieldsFetched": 1,
+          "expected": 1,
+          "asOfDate": "2026-12-30",
+          "message": "长江现货 1#铜 最低 97930 / 最高 98330 / 均价 98130"
+        },
+        {
+          "id": "smm",
+          "name": "上海有色网报价（中金网公开转载）",
+          "access": "today-only",
+          "status": "ok",
+          "fieldsFetched": 6,
+          "expected": 6,
+          "asOfDate": "2026-12-30",
+          "message": "基本金属：1#锌锭 均价 24090，1#电解镍 均价 110600，1#锡 均价 301250，1#电解铜 均价 97410；贵金属：铂99.95%(元/克) 均价 340，钯99.95%(元/克) 均价 229"
+        },
+        {
+          "id": "huatong",
+          "name": "中国白银网（华通报价）",
+          "access": "today-only",
+          "status": "ok",
+          "fieldsFetched": 2,
+          "expected": 2,
+          "asOfDate": "2026-12-30",
+          "message": "华通白银 国标三号 结算价 9851（定盘价 9738）；华通贵金属 钯粉 99.95% 今日均价 213（212-214）"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1798621000703",
       "date": "2026-12-30",
