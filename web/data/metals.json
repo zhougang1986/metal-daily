@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:30:18.925Z",
+  "generatedAt": "2026-12-30T08:56:45.585Z",
   "site": {
     "name": "金属日帖",
     "shortName": "金属日帖",
@@ -799,10 +799,122 @@
           "runId": "2026-12-29-1798534756109"
         }
       }
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "status": "partial",
+      "filled": 14,
+      "total": 15,
+      "origin": "crawl",
+      "savedAt": "2026-12-30T08:56:45.550Z",
+      "updatedAt": "2026-12-30T08:56:45.550Z",
+      "runId": "2026-12-30-1798621000703",
+      "note": "",
+      "items": {
+        "shfe_cu": {
+          "v": 95130,
+          "src": "shfe",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "shfe_cu_day_avg": {
+          "v": 95100,
+          "src": "shfe",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "shfe_ni": {
+          "v": 109920,
+          "src": "shfe",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "sge_au9995": {
+          "v": 761.87,
+          "src": "sge",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "sge_au9999": {
+          "v": 764.9,
+          "src": "sge",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "ccmn_cu": {
+          "v": 98130,
+          "src": "ccmn",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "smm_cu": {
+          "v": 97410,
+          "src": "smm",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "smm_ni": {
+          "v": 110600,
+          "src": "smm",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "smm_zn": {
+          "v": 24090,
+          "src": "smm",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "smm_sn": {
+          "v": 301250,
+          "src": "smm",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "smm_pt": {
+          "v": 340,
+          "src": "smm",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "smm_pd_imp": {
+          "v": 229,
+          "src": "smm",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "ht_ag3": {
+          "v": 9851,
+          "src": "huatong",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        },
+        "ht_pd_powder": {
+          "v": 213,
+          "src": "huatong",
+          "at": "2026-12-30T08:56:40.703Z",
+          "from": "crawl",
+          "runId": "2026-12-30-1798621000703"
+        }
+      }
     }
   ],
   "status": {
-    "lastRunAt": "2026-12-29T09:30:09.243Z",
+    "lastRunAt": "2026-12-30T08:56:40.703Z",
     "scheduler": {
       "days": [
         "Mon",
@@ -823,71 +935,153 @@
         "id": "shfe",
         "name": "上海期货交易所",
         "access": "public",
-        "lastRunAt": "2026-12-29T09:30:09.243Z",
+        "lastRunAt": "2026-12-30T08:56:40.703Z",
         "lastStatus": "ok",
-        "lastMessage": "铜 CU2701 结算价 95810；镍 NI2701 结算价 111740；日间均价取 CU2701 9:00-15:00",
-        "lastAsOfDate": "2026-12-29",
+        "lastMessage": "铜 CU2701 结算价 95130；镍 NI2701 结算价 109920；日间均价取 CU2701 9:00-15:00",
+        "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 3,
         "expected": 0,
-        "lastSuccessAt": "2026-12-29T09:30:09.243Z",
+        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
         "fields": []
       },
       "sge": {
         "id": "sge",
         "name": "上海黄金交易所",
         "access": "public",
-        "lastRunAt": "2026-12-29T09:30:09.243Z",
+        "lastRunAt": "2026-12-30T08:56:40.703Z",
         "lastStatus": "ok",
-        "lastMessage": "Au99.95 加权平均价 777，Au99.99 加权平均价 776.74",
-        "lastAsOfDate": "2026-12-29",
+        "lastMessage": "Au99.95 加权平均价 761.87，Au99.99 加权平均价 764.9",
+        "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 2,
         "expected": 0,
-        "lastSuccessAt": "2026-12-29T09:30:09.243Z",
+        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
         "fields": []
       },
       "ccmn": {
         "id": "ccmn",
         "name": "长江有色金属网",
         "access": "today-only",
-        "lastRunAt": "2026-12-29T09:30:09.243Z",
+        "lastRunAt": "2026-12-30T08:56:40.703Z",
         "lastStatus": "ok",
-        "lastMessage": "长江现货 1#铜 最低 99500 / 最高 99900 / 均价 99700",
-        "lastAsOfDate": "2026-12-29",
+        "lastMessage": "长江现货 1#铜 最低 97930 / 最高 98330 / 均价 98130",
+        "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 1,
         "expected": 0,
-        "lastSuccessAt": "2026-12-29T09:30:09.243Z",
+        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
         "fields": []
       },
       "smm": {
         "id": "smm",
         "name": "上海有色网报价（中金网公开转载）",
         "access": "today-only",
-        "lastRunAt": "2026-12-29T09:30:09.243Z",
+        "lastRunAt": "2026-12-30T08:56:40.703Z",
         "lastStatus": "ok",
-        "lastMessage": "基本金属：1#锌锭 均价 24050，1#电解镍 均价 114250，1#电解铜 均价 99395，1#锡 均价 310050；贵金属：铂99.95%(元/克) 均价 343，钯99.95%(元/克) 均价 235",
-        "lastAsOfDate": "2026-12-29",
+        "lastMessage": "基本金属：1#锌锭 均价 24090，1#电解镍 均价 110600，1#锡 均价 301250，1#电解铜 均价 97410；贵金属：铂99.95%(元/克) 均价 340，钯99.95%(元/克) 均价 229",
+        "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 6,
         "expected": 0,
-        "lastSuccessAt": "2026-12-29T09:30:09.243Z",
+        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
         "fields": []
       },
       "huatong": {
         "id": "huatong",
         "name": "中国白银网（华通报价）",
         "access": "today-only",
-        "lastRunAt": "2026-12-29T09:30:09.243Z",
+        "lastRunAt": "2026-12-30T08:56:40.703Z",
         "lastStatus": "ok",
-        "lastMessage": "华通白银 国标三号 结算价 10010（定盘价 9971）；华通贵金属 钯粉 99.95% 今日均价 217（216-218）",
-        "lastAsOfDate": "2026-12-29",
+        "lastMessage": "华通白银 国标三号 结算价 9851（定盘价 9738）；华通贵金属 钯粉 99.95% 今日均价 213（212-214）",
+        "lastAsOfDate": "2026-12-30",
         "lastFieldsFetched": 2,
         "expected": 0,
-        "lastSuccessAt": "2026-12-29T09:30:09.243Z",
+        "lastSuccessAt": "2026-12-30T08:56:40.703Z",
         "fields": []
       }
     },
     "canCrawl": false
   },
   "logs": [
+    {
+      "id": "2026-12-30-1798621000703",
+      "date": "2026-12-30",
+      "trigger": "schedule",
+      "startedAt": "2026-12-30T08:56:40.703Z",
+      "finishedAt": "2026-12-30T08:56:45.550Z",
+      "durationMs": 4847,
+      "fetchedCount": 14,
+      "saved": {
+        "added": 14,
+        "updated": 0,
+        "changed": true
+      },
+      "snapshot": {
+        "status": "partial",
+        "filled": 14,
+        "total": 15,
+        "origin": "crawl"
+      },
+      "outcome": "saved",
+      "note": "写入 14 项（新增 14，更新 0）；11 项仍缺失",
+      "missing": [
+        {
+          "key": "smm_pd_dom",
+          "reason": "来源公开页面未单列该字段",
+          "status": "ok"
+        }
+      ],
+      "kept": [],
+      "sources": [
+        {
+          "id": "shfe",
+          "name": "上海期货交易所",
+          "access": "public",
+          "status": "ok",
+          "fieldsFetched": 3,
+          "expected": 3,
+          "asOfDate": "2026-12-30",
+          "message": "铜 CU2701 结算价 95130；镍 NI2701 结算价 109920；日间均价取 CU2701 9:00-15:00"
+        },
+        {
+          "id": "sge",
+          "name": "上海黄金交易所",
+          "access": "public",
+          "status": "ok",
+          "fieldsFetched": 2,
+          "expected": 2,
+          "asOfDate": "2026-12-30",
+          "message": "Au99.95 加权平均价 761.87，Au99.99 加权平均价 764.9"
+        },
+        {
+          "id": "ccmn",
+          "name": "长江有色金属网",
+          "access": "today-only",
+          "status": "ok",
+          "fieldsFetched": 1,
+          "expected": 1,
+          "asOfDate": "2026-12-30",
+          "message": "长江现货 1#铜 最低 97930 / 最高 98330 / 均价 98130"
+        },
+        {
+          "id": "smm",
+          "name": "上海有色网报价（中金网公开转载）",
+          "access": "today-only",
+          "status": "ok",
+          "fieldsFetched": 6,
+          "expected": 6,
+          "asOfDate": "2026-12-30",
+          "message": "基本金属：1#锌锭 均价 24090，1#电解镍 均价 110600，1#锡 均价 301250，1#电解铜 均价 97410；贵金属：铂99.95%(元/克) 均价 340，钯99.95%(元/克) 均价 229"
+        },
+        {
+          "id": "huatong",
+          "name": "中国白银网（华通报价）",
+          "access": "today-only",
+          "status": "ok",
+          "fieldsFetched": 2,
+          "expected": 2,
+          "asOfDate": "2026-12-30",
+          "message": "华通白银 国标三号 结算价 9851（定盘价 9738）；华通贵金属 钯粉 99.95% 今日均价 213（212-214）"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1798536609243",
       "date": "2026-12-29",
