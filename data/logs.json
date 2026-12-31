@@ -2067,5 +2067,182 @@
         "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。"
       }
     ]
+  },
+  {
+    "id": "2026-12-31-1798707319256",
+    "date": "2026-12-31",
+    "trigger": "schedule",
+    "startedAt": "2026-12-31T08:55:19.256Z",
+    "finishedAt": "2026-12-31T08:55:26.377Z",
+    "durationMs": 7121,
+    "fetchedCount": 9,
+    "saved": {
+      "added": 9,
+      "updated": 0,
+      "changed": true
+    },
+    "snapshot": {
+      "status": "partial",
+      "filled": 9,
+      "total": 25,
+      "origin": "crawl"
+    },
+    "outcome": "saved",
+    "note": "写入 9 项（新增 9，更新 0）；16 项仍缺失",
+    "missing": [
+      {
+        "key": "shfe_cu",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "shfe_cu_day_avg",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "shfe_ni",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "smm_pd_dom",
+        "reason": "来源公开页面未单列该字段",
+        "status": "ok"
+      },
+      {
+        "key": "sge_au9995",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "sge_au9999",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "rtj_gold",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_silver",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt9995",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pd",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_rh",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ir",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ru",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      },
+      {
+        "key": "cny_intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      }
+    ],
+    "kept": [],
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "failed",
+        "fieldsFetched": 0,
+        "expected": 3,
+        "asOfDate": null,
+        "message": "抓取异常"
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "failed",
+        "fieldsFetched": 0,
+        "expected": 2,
+        "asOfDate": null,
+        "message": "抓取异常"
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "ok",
+        "fieldsFetched": 1,
+        "expected": 1,
+        "asOfDate": "2026-12-31",
+        "message": "长江现货 1#铜 最低 98300 / 最高 98700 / 均价 98500"
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "ok",
+        "fieldsFetched": 6,
+        "expected": 6,
+        "asOfDate": "2026-12-31",
+        "message": "基本金属：1#锌锭 均价 24050，1#电解镍 均价 112100，1#电解铜 均价 101235，1#锡 均价 299450；贵金属：钯99.95%(元/克) 均价 233，铂99.95%(元/克) 均价 354"
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "ok",
+        "fieldsFetched": 2,
+        "expected": 2,
+        "asOfDate": "2026-12-31",
+        "message": "华通白银 国标三号 结算价 9980（定盘价 9576）；华通贵金属 钯粉 99.95% 今日均价 211（210-212）"
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "fieldsFetched": 0,
+        "expected": 8,
+        "asOfDate": null,
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。"
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "fieldsFetched": 0,
+        "expected": 2,
+        "asOfDate": null,
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。"
+      }
+    ]
   }
 ]
