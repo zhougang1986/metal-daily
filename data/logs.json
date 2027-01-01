@@ -2613,5 +2613,222 @@
         "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。"
       }
     ]
+  },
+  {
+    "id": "2027-01-01-1798795743663",
+    "date": "2027-01-01",
+    "trigger": "schedule",
+    "startedAt": "2027-01-01T09:29:03.663Z",
+    "finishedAt": "2027-01-01T09:29:10.270Z",
+    "durationMs": 6607,
+    "fetchedCount": 0,
+    "saved": {
+      "added": 0,
+      "updated": 0,
+      "changed": false
+    },
+    "snapshot": null,
+    "outcome": "no_data",
+    "note": "本次未取得可写入的数据，未生成新记录",
+    "missing": [
+      {
+        "key": "shfe_cu",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "shfe_cu_day_avg",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "shfe_ni",
+        "reason": "抓取异常",
+        "status": "failed"
+      },
+      {
+        "key": "ccmn_cu",
+        "reason": "长江有色页面仅展示最新交易日 2026-12-31，无 2027-01-01 历史查询",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_cu",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_ni",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_zn",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_sn",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_pt",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_pd_imp",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "smm_pd_dom",
+        "reason": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "ht_ag3",
+        "reason": "华通页面仅展示最新交易日 2026-12-31 的报价，无 2027-01-01 历史数据",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "ht_pd_powder",
+        "reason": "华通页面仅展示最新交易日 2026-12-31 的报价，无 2027-01-01 历史数据",
+        "status": "date_mismatch"
+      },
+      {
+        "key": "sge_au9995",
+        "reason": "上金所页面未返回 Au99.95 / Au99.99 加权平均价（可能非交易日或尚未发布）",
+        "status": "failed"
+      },
+      {
+        "key": "sge_au9999",
+        "reason": "上金所页面未返回 Au99.95 / Au99.99 加权平均价（可能非交易日或尚未发布）",
+        "status": "failed"
+      },
+      {
+        "key": "rtj_gold",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_silver",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pt9995",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_pd",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_rh",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ir",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "rtj_ru",
+        "reason": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。",
+        "status": "unavailable"
+      },
+      {
+        "key": "intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      },
+      {
+        "key": "cny_intl_pd",
+        "reason": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。",
+        "status": "unavailable"
+      }
+    ],
+    "kept": [],
+    "sources": [
+      {
+        "id": "shfe",
+        "name": "上海期货交易所",
+        "access": "public",
+        "status": "failed",
+        "fieldsFetched": 0,
+        "expected": 3,
+        "asOfDate": null,
+        "message": "抓取异常"
+      },
+      {
+        "id": "sge",
+        "name": "上海黄金交易所",
+        "access": "public",
+        "status": "failed",
+        "fieldsFetched": 0,
+        "expected": 2,
+        "asOfDate": null,
+        "message": "上金所页面未返回 Au99.95 / Au99.99 加权平均价（可能非交易日或尚未发布）"
+      },
+      {
+        "id": "ccmn",
+        "name": "长江有色金属网",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "fieldsFetched": 0,
+        "expected": 1,
+        "asOfDate": "2026-12-31",
+        "message": "长江有色页面仅展示最新交易日 2026-12-31，无 2027-01-01 历史查询"
+      },
+      {
+        "id": "smm",
+        "name": "上海有色网报价（中金网公开转载）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "fieldsFetched": 0,
+        "expected": 6,
+        "asOfDate": "2026-12-31",
+        "message": "中金网现货行情列表（前 4 页）未找到 2027-01-01 的上海有色基本金属/贵金属报价文章"
+      },
+      {
+        "id": "huatong",
+        "name": "中国白银网（华通报价）",
+        "access": "today-only",
+        "status": "date_mismatch",
+        "fieldsFetched": 0,
+        "expected": 2,
+        "asOfDate": "2026-12-31",
+        "message": "华通页面仅展示最新交易日 2026-12-31 的报价，无 2027-01-01 历史数据"
+      },
+      {
+        "id": "rtj",
+        "name": "融通金",
+        "access": "unavailable",
+        "status": "unavailable",
+        "fieldsFetched": 0,
+        "expected": 8,
+        "asOfDate": null,
+        "message": "已确认行情走 WebSocket 二进制推送，连接后不发送订阅无数据返回；字段映射与协议尚未解析，不做猜测取值。"
+      },
+      {
+        "id": "intl",
+        "name": "国际钯 / 人民币国际钯",
+        "access": "unavailable",
+        "status": "unavailable",
+        "fieldsFetched": 0,
+        "expected": 2,
+        "asOfDate": null,
+        "message": "图片未列出网址，公开检索未找到可验证该两项数值与计价单位的来源，待补充来源后再接入。"
+      }
+    ]
   }
 ]
